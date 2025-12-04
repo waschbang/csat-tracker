@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------- Global UI Styling ---------- */
+
+html, body {
+  padding: 0;
+  margin: 0;
+  background-color: #070707;
+  color: #f8fafc;
+  font-family: 'Inter', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(233, 106, 139, 0.5);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(233, 106, 139, 0.7);
+}
+
+/* Glassmorphic Card */
+.glass-card {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 16px;
+  border-radius: 18px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 4px 20px rgb(0 0 0 / 0.4);
+  animation: fadeIn 0.4s ease;
+}
+
+/* Section Headings */
+.section-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #e96a8b;
+  margin-bottom: 8px;
+}
